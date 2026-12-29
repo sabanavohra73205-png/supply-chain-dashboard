@@ -38,7 +38,7 @@
   .col .cbar{width:100%;max-width:36px;background:#4A2C1A;transition:height .4s;min-height:3px}
   .col .clab{font-size:11.5px;white-space:nowrap}
   .col.sel .cbar{outline:3px solid #B44A2B}
-  .rot{height:208px}
+  .rot{height:188px}
   .rot .clab{transform:rotate(-38deg);transform-origin:top right;font-size:11.5px;margin-top:14px}
   .donut-flex{display:flex;align-items:center;gap:16px;justify-content:center;margin-top:18px}
   .legend{font-size:14px}
@@ -88,17 +88,17 @@
     </div>
 
     <div class="panel"><h2>Inventory Value by Category</h2><div id="chCategory"></div><div class="axis"><span>₹ 0M</span><span>₹ 1M</span><span>₹ 2M</span><span>₹ 3M</span></div></div>
-    <div class="panel"><h2>Monthly Shipping Cost</h2><svg id="chMonth" width="100%" height="232" viewBox="0 0 460 232" preserveAspectRatio="none"></svg><div class="chart-legend"><i style="background:#4A2C1A"></i>Increase<i style="background:#ECCBAA;border:1px solid #8C5D49"></i>Decrease<i style="background:#D19C85"></i>Total</div></div>
+    <div class="panel"><h2>Monthly Shipping Cost</h2><svg id="chMonth" width="100%" height="190" viewBox="0 0 460 232" preserveAspectRatio="none"></svg><div class="chart-legend"><i style="background:#4A2C1A"></i>Increase<i style="background:#ECCBAA;border:1px solid #8C5D49"></i>Decrease<i style="background:#D19C85"></i>Total</div></div>
     <div class="panel"><h2>Orders by Delivery Status</h2>
       <div class="donut-flex"><svg id="donut" width="165" height="165" viewBox="0 0 165 165"></svg><div class="legend" id="donutLegend"></div></div></div>
 
     <div class="panel"><h2>Defect Rate % by Supplier.</h2><div class="cols rot" id="chSupplier"></div></div>
-    <div class="panel"><h2>Warehouse Capacity vs Current Stock</h2><svg id="chWarehouse" width="100%" height="232" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Warehouse Capacity vs Current Stock</h2><svg id="chWarehouse" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
     <div class="panel"><h2>Dead Stock Value by Product.</h2><div class="treemap" id="chProduct"></div><div class="tm-legend" id="tmLegend"></div></div>
 
-    <div class="panel"><h2>Orders by Stock Status</h2><svg id="chStock" width="100%" height="232" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Orders by Stock Status</h2><svg id="chStock" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
     <div class="panel"><h2>Order to Stock Flow</h2><div id="chFunnel"></div></div>
-    <div class="panel"><h2>Monthly On-Time Delivery %</h2><svg id="line" width="100%" height="232" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Monthly On-Time Delivery %</h2><svg id="line" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
   </div>
 
 <script>
