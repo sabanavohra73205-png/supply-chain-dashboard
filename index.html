@@ -11,37 +11,37 @@
   .titlebar h1{font-size:clamp(18px,2vw,26px);color:#3B2413;font-weight:800}
   .reset{position:absolute;right:14px;background:transparent;color:#5F3827;border:none;font-size:20px;cursor:pointer;opacity:.75}
   .reset:hover{opacity:1}
-  .main{display:grid;grid-template-columns:28.4% 1fr 1fr 0.95fr;grid-template-rows:repeat(3,238px);gap:10px;max-width:1340px;margin:0 auto}
+  .main{display:grid;grid-template-columns:28.4% 1fr 1fr 0.95fr;grid-template-rows:repeat(3,256px);gap:10px;max-width:1340px;margin:0 auto}
   .left{display:flex;flex-direction:column;gap:10px;grid-row:span 3}
   .kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .kpi{background:#ECCBAA;border:1.5px solid #3B2413;border-radius:8px;padding:12px 16px;height:114px}
-  .kpi .label{font-size:16px;font-weight:600;color:#3B2413}
-  .kpi .value{font-size:clamp(26px,2.2vw,40px);font-weight:800;color:#242424;margin-top:12px}
-  .panel{background:#ECCBAA;border:1.5px solid #3B2413;border-radius:8px;padding:16px 18px;overflow:hidden}
+  .kpi .label{font-size:14.5px;white-space:nowrap;font-weight:600;color:#3B2413}
+  .kpi .value{font-size:clamp(24px,2vw,34px);font-weight:800;color:#242424;margin-top:8px}
+  .panel{background:#ECCBAA;border:1.5px solid #3B2413;border-radius:8px;padding:12px 14px;overflow:hidden}
   .panel h2{font-size:16.5px;color:#242424;font-weight:700;margin-bottom:14px;white-space:nowrap}
   .slicer{background:#ECCBAA;border:1.5px solid #3B2413;border-radius:8px;padding:12px 16px;height:94px}
   .slicer label{display:block;font-size:16.5px;font-weight:700;margin-bottom:18px}
   .slicer select{width:100%;padding:6px 4px;font-size:14px;border:none;border-bottom:1px solid #8C5D49;background:transparent;cursor:pointer;color:#242424}
   .map{flex:1}
   .map svg{background:#E8E8E8}
-  .bar-row{display:grid;grid-template-columns:96px 1fr 62px;align-items:center;gap:8px;margin:21px 0;cursor:pointer;padding:2px}
+  .bar-row{display:grid;grid-template-columns:76px 1fr 54px;align-items:center;gap:8px;margin:21px 0;cursor:pointer;padding:2px}
   .bar-row .name{font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .track{height:22px}
   .fill{height:100%;background:#4A2C1A;transition:width .4s}
   .bar-row .val{font-size:12.5px}
-  .axis{display:flex;justify-content:space-between;margin:4px 62px 0 104px;font-size:12px;color:#3B2413}
+  .axis{display:flex;justify-content:space-between;margin:4px 54px 0 84px;font-size:12px;color:#3B2413}
   .dim{opacity:.35}
   .sel{outline:2.5px solid #B44A2B}
-  .cols{display:flex;align-items:flex-end;gap:6px;height:196px}
-  .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;height:100%;cursor:pointer;min-width:0}
+  .cols{display:flex;align-items:flex-end;gap:6px;height:196px;min-width:0;overflow:hidden}
+  .col{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;height:100%;cursor:pointer;min-width:0}
   .col .cval{font-size:11px;font-weight:600;color:#242424}
   .col .cbar{width:100%;max-width:36px;background:#4A2C1A;transition:height .4s;min-height:3px}
   .col .clab{font-size:11.5px;white-space:nowrap}
   .col.sel .cbar{outline:3px solid #B44A2B}
-  .rot{height:188px}
+  .rot{height:172px}
   .rot .clab{transform:rotate(-38deg);transform-origin:top right;font-size:11.5px;margin-top:14px}
   .donut-flex{display:flex;align-items:center;gap:16px;justify-content:center;margin-top:18px}
-  .legend{font-size:14px}
+  .legend{font-size:13px;white-space:nowrap}
   .legend div{cursor:pointer;padding:7px 6px}
   .legend .dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#4A2C1A;margin-right:8px}
   .treemap{display:flex;gap:3px;height:158px}
@@ -55,7 +55,7 @@
   .funnel-pct{text-align:center;font-size:13px;margin:6px 0 4px 120px}
   .funnel-row{display:grid;grid-template-columns:128px 1fr;align-items:center;gap:8px;margin:10px 0}
   .funnel-row .fname{font-size:12.5px;text-align:right}
-  .funnel-bar{height:52px;background:#4A2C1A;transition:width .4s;margin:0 auto}
+  .funnel-bar{height:40px;background:#4A2C1A;transition:width .4s;margin:0 auto}
   .pin{cursor:pointer}
   .pin text{font-family:'Segoe UI',Verdana,Arial,sans-serif;font-size:12px;fill:#555}
   .chart-legend{font-size:12px;margin-top:8px;text-align:center}
@@ -88,17 +88,17 @@
     </div>
 
     <div class="panel"><h2>Inventory Value by Category</h2><div id="chCategory"></div><div class="axis"><span>₹ 0M</span><span>₹ 1M</span><span>₹ 2M</span><span>₹ 3M</span></div></div>
-    <div class="panel"><h2>Monthly Shipping Cost</h2><svg id="chMonth" width="100%" height="190" viewBox="0 0 460 232" preserveAspectRatio="none"></svg><div class="chart-legend"><i style="background:#4A2C1A"></i>Increase<i style="background:#ECCBAA;border:1px solid #8C5D49"></i>Decrease<i style="background:#D19C85"></i>Total</div></div>
+    <div class="panel"><h2>Monthly Shipping Cost</h2><svg id="chMonth" width="100%" height="168" viewBox="0 0 460 232" preserveAspectRatio="none"></svg><div class="chart-legend"><i style="background:#4A2C1A"></i>Increase<i style="background:#ECCBAA;border:1px solid #8C5D49"></i>Decrease<i style="background:#D19C85"></i>Total</div></div>
     <div class="panel"><h2>Orders by Delivery Status</h2>
       <div class="donut-flex"><svg id="donut" width="165" height="165" viewBox="0 0 165 165"></svg><div class="legend" id="donutLegend"></div></div></div>
 
     <div class="panel"><h2>Defect Rate % by Supplier.</h2><div style="display:flex;gap:4px"><div style="display:flex;flex-direction:column;justify-content:space-between;height:150px;font-size:11.5px;padding:18px 0 38px"><span>5%</span><span>0%</span></div><div class="cols rot" id="chSupplier" style="flex:1"></div></div></div>
-    <div class="panel"><h2>Warehouse Capacity vs Current Stock</h2><svg id="chWarehouse" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Warehouse Capacity vs Current Stock</h2><svg id="chWarehouse" width="100%" height="188" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
     <div class="panel"><h2>Dead Stock Value by Product.</h2><div class="treemap" id="chProduct"></div><div class="tm-legend" id="tmLegend"></div></div>
 
-    <div class="panel"><h2>Orders by Stock Status</h2><svg id="chStock" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Orders by Stock Status</h2><svg id="chStock" width="100%" height="188" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
     <div class="panel"><h2>Order to Stock Flow</h2><div id="chFunnel"></div></div>
-    <div class="panel"><h2>Monthly On-Time Delivery %</h2><svg id="line" width="100%" height="206" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
+    <div class="panel"><h2>Monthly On-Time Delivery %</h2><svg id="line" width="100%" height="188" viewBox="0 0 440 232" preserveAspectRatio="none"></svg></div>
   </div>
 
 <script>
@@ -241,7 +241,7 @@ function render(){
     `<div style="display:flex;flex-direction:column;gap:3px;flex:1.55">${tileHTML('Noise Cancelling Headphones')}${tileHTML('Mechanical Keyboard')}</div>
      <div style="display:flex;flex-direction:column;gap:3px;flex:1.6">
        <div style="display:flex;gap:3px;flex:2.6">${tileHTML('USB-C Hub')}${tileHTML('Webcam HD')}</div>
-       <div style="display:flex;flex:1">${tileHTML('Desk Lamp LED')}</div>
+       <div style="display:flex;flex:0.55">${tileHTML('Desk Lamp LED')}</div>
      </div>`;
   document.getElementById('tmLegend').innerHTML=pData.map(([name])=>
     `<i style="background:${tileColors[name]||'#7A5C3E'}"></i>${name.split(' ').slice(0,2).join(' ')}…`).join('');
